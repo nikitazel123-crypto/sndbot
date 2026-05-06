@@ -1,0 +1,1 @@
+worker: python snd_bot.py
